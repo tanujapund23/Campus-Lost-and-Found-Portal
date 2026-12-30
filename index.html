@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Campus Lost & Found Portal</h1>
+<p>Find Lost Items and Report Found Items</p>
+
+<h2>Welcome!</h2>
+<h2>User Registration</h2>
+
+<form action="register" method="post">
+
+
+        <input type="text" name="name" placeholder="Enter Name" required><br><br>
+
+        <input type="email" name="email" placeholder="Enter Email" required><br><br>
+
+        <input type="password" name="password" placeholder="Enter Password" required><br><br>
+
+        <input type="tel" name="phone" placeholder="Enter Phone"><br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+    <h2>User Login</h2>
+
+    <form action="login" method="post">
+
+        <input type="email" name="email"
+               placeholder="Enter Email" required><br><br>
+
+        <input type="password" name="password"
+               placeholder="Enter Password" required><br><br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+<br><br>
+<h2>Search Item</h2>
+
+<form action="searchItem" method="get">
+    <input type="text" name="item_name"
+           placeholder="Enter Item Name" required>
+    <button type="submit">Search</button>
+</form>
+<br><br>
+<h2>View Lost Items</h2>
+<a href="viewLostItems">
+    <button type="button">View Lost Items</button>
+</a>
+<br><br>
+<h2>View Found Items</h2>
+<a href="viewFoundItems">
+    <button type="button">View Found Items</button>
+</a><br><br>
+<h2>Update Item</h2>
+
+<form action="updateItem" method="post">
+    <input type="number" name="item_id"
+           placeholder="Enter Item ID" required><br><br>
+
+    <input type="text" name="item_name"
+           placeholder="Enter New Item Name" required><br><br>
+
+    <input type="text" name="description"
+           placeholder="Enter New Description" required><br><br>
+
+    <input type="text" name="category"
+           placeholder="Enter Category"><br><br>
+
+    <select name="item_status" required>
+        <option value="">Select Status</option>
+        <option value="Lost">Lost</option>
+        <option value="Found">Found</option>
+    </select><br><br>
+
+    <input type="text" name="location"
+           placeholder="Enter New Location" required><br><br>
+
+    <button type="submit">Update Item</button>
+</form>
+<br><br>
+<h2>Delete Item</h2>
+
+<form action="deleteItem" method="post">
+    <input type="number" name="item_id"
+           placeholder="Enter Item ID to Delete" required><br><br>
+
+    <button type="submit">Delete Item</button>
+</form>
+<h2 id="report">Report Lost / Found Item</h2>
+
+<form action="report" method="post">
+    <input type="text" name="item_name"
+           placeholder="Enter Item Name" required><br><br>
+
+    <input type="text" name="description"
+           placeholder="Enter Description" required><br><br>
+
+    <input type="text" name="category"
+           placeholder="Enter Category"><br><br>
+
+    <select name="item_status" required>
+        <option value="">Select Status</option>
+        <option value="Lost">Lost</option>
+        <option value="Found">Found</option>
+    </select><br><br>
+
+    <input type="text" name="location"
+           placeholder="Enter Location" required><br><br>
+
+    <button type="submit">Submit Item</button>
+</form>
+
+<h2>All Lost & Found Items</h2>
+
+<div class="item-box">
+    <h3>Black Wallet</h3>
+    <p>Description: Black leather wallet</p>
+    <p>Category: Accessories</p>
+    <p>Status: Lost</p>
+    <p>Location: College Library</p>
+</div>
+<button>Register</button>
+<button>Login</button>
+<a href="#report">
+    <button type="button">Report Item</button>
+</a>
+<button>View Items</button>
+
+</body>
+</html>
